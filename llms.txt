@@ -1,0 +1,32 @@
+# Cliff Dawis
+
+> I help local and service businesses get found on Google and AI search, then set up GoHighLevel so every lead gets a reply.
+
+SEO Lead and Web Developer based in Polomolok, Philippines. Works with agencies and businesses in the US, UK and Australia.
+
+## Pages
+- [Projects](https://cliffdawis.github.io/projects/): every site built or optimized, with results
+- [Services](https://cliffdawis.github.io/services/): what each service covers
+- [About](https://cliffdawis.github.io/about/): experience, tools and certifications
+
+## Services
+- [Technical SEO](https://cliffdawis.github.io/services/#technical-seo): I find what stops Google from crawling and ranking your pages, then fix it.
+- [Local SEO](https://cliffdawis.github.io/services/#local-seo): I help local businesses show up in the Map Pack and on the sites people check before they call.
+- [AEO and GEO](https://cliffdawis.github.io/services/#aeo-geo): I make your pages easy for AI search tools to read, trust and quote.
+- [GoHighLevel automation](https://cliffdawis.github.io/services/#gohighlevel): I set up the system that answers, books and follows up with every lead.
+- [Web development](https://cliffdawis.github.io/services/#web-development): I build and fix WordPress sites that load fast and are ready for search from day one.
+
+## Case studies
+- [McClain Performance Institute](https://cliffdawis.github.io/work/mcclain-performance/): How I built and tuned a WordPress site for a US sprint coaching brand: mobile PageSpeed 86 to 97, Event schema and GoHighLevel forms.
+- [Agency Boost](https://cliffdawis.github.io/work/agency-boost/): How I rebuilt the Agency Boost website and moved its lead form, tracking and reporting into one system.
+- [An athlete sponsorship site](https://cliffdawis.github.io/work/athlete-sponsorship-site/): How I built a fast, schema-rich sponsorship site for a US Masters sprinter from a supplied design.
+- [A Wisconsin electrical contractor](https://cliffdawis.github.io/work/wisconsin-electrician/): An SEO recovery for a Northeast Wisconsin electrician: titles, internal links, redirects, local proof and keyword tracking.
+- [Dark Wolf Collectibles](https://cliffdawis.github.io/work/dark-wolf-collectibles/): Technical SEO, keyword strategy, Google Business Profile and tracking for an anime and collectibles shop: +1,043% sessions and +372% revenue in 6 months.
+- [HalfMarathons.net](https://cliffdawis.github.io/work/halfmarathons/): A technical SEO audit for a race listings site that fixed 1,000+ crawl errors.
+- [Numana Digital](https://cliffdawis.github.io/work/numana-digital/): SEO and GoHighLevel automation across 50+ client sites for a US digital marketing agency.
+
+## Contact
+- Book a call: https://calendly.com/cliffdawisbusiness/30min
+- Email: cliffdawisbusiness@gmail.com
+- WhatsApp: https://wa.me/639270282412
+- LinkedIn: https://www.linkedin.com/in/cliffdawis/
